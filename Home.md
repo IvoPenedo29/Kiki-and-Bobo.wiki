@@ -1,6 +1,4 @@
-<p align="center">
-  ![](https://github.com/IvoPenedo29/Images/blob/master/Raindrop%20Interactive.png)
-</p>
+![](https://github.com/IvoPenedo29/Images/blob/master/Raindrop%20Interactive.png)
 
 Wiki for:
 
