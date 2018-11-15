@@ -1,4 +1,4 @@
-![](https://github.com/IvoPenedo29/Images/blob/master/Raindrop%20Interactive.png?style=centerme)
+![](https://github.com/IvoPenedo29/Images/blob/master/Raindrop%20Interactive.png%style=centerme)
 
 Wiki for:
 
