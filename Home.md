@@ -1,5 +1,5 @@
 <p align="center">
-  <![](https://github.com/IvoPenedo29/Images/blob/master/Raindrop%20Interactive.png)>
+  ![](https://github.com/IvoPenedo29/Images/blob/master/Raindrop%20Interactive.png)
 </p>
 
 Wiki for:
