@@ -6,4 +6,6 @@
   Wiki for:
 </p>
 
-![](https://github.com/IvoPenedo29/Images/blob/master/Kiki%20and%20Bobo.png)
+<p align="center">
+  <img src="https://github.com/IvoPenedo29/Images/blob/master/Kiki%20and%20Bobo.png" width="100" height="100">
+</p>
