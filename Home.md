@@ -23,8 +23,8 @@
 <br/>
 <br/>
 <p align="center">
-  All work Copyright © 2018 by Raindrop Interactive  
-  Written by Duarte Carneiro, Ivo Penedo, Vasco Borges  
-  Version#2.00 
-  Thursday, November 22, 2018  
+  All work Copyright © 2018 by Raindrop Interactive <br/>
+  Written by Duarte Carneiro, Ivo Penedo, Vasco Borges <br/>
+  Version#2.00 <br/>
+  Thursday, November 22, 2018 <br/>
 </p>
