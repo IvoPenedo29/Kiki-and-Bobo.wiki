@@ -19,5 +19,5 @@ Kiki and Bobo is inspired by Captain Toad Treasure Tracker in terms of perspecti
   <img src="https://github.com/IvoPenedo29/Images/blob/master/Mario%20Odyssey.png" width="316" height="178">
 </p>
 <p align="right">
-  <img src="https://github.com/IvoPenedo29/Images/blob/master/Captain%20Toad.jpg" width="100" height="100">
+  <img src="https://github.com/IvoPenedo29/Images/blob/master/Captain%20Toad.jpg" width="316.5" height="178">
 </p>
