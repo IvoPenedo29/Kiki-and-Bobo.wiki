@@ -15,7 +15,7 @@ obstacles or enter pipes.
 
 ## Inspirations
 Kiki and Bobo is inspired by Captain Toad Treasure Tracker in terms of perspective and puzzle solving and Super Mario Odyssey (Luncheon Kingdom) in term os aesthetics.
-<p align="left">
+<p align="center">
   <img src="https://github.com/IvoPenedo29/Images/blob/master/Mario%20Odyssey.png" width="316" height="178">
   <img src="https://github.com/IvoPenedo29/Images/blob/master/Captain%20Toad.jpg" width="316.5" height="178">
 </p>
