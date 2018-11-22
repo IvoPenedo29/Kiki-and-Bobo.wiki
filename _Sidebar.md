@@ -1,6 +1,6 @@
 __Kiki and Bobo__
 
-[Home](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Home)
+* [Home](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Home)
 
 __Exexcutive Summary__
 
