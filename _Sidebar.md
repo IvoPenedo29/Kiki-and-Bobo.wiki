@@ -11,3 +11,4 @@ __Kiki and Bobo__
   * [Platform](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Executive-Summary#platform)
   * [Unique Selling Point](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Executive-Summary#unique-selling-point)
   * [Opportunity](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Executive-Summary#opportunity)
+* [Core Concept](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Core-Concept)
