@@ -26,3 +26,12 @@
 <p align="center">
   <img src="https://github.com/IvoPenedo29/Images/blob/master/Level%2001%20-%20Fifth.png" width="635,5" height="357">
 </p>
+<p align="justify">
+  If each of the player's throw their current spheres to the other side then the players can pick up the correct sphere and place it on the right colored place. Opening the door and making it possible to reach the next level.
+</p>
+<p align="center">
+  <img src="https://github.com/IvoPenedo29/Images/blob/master/Level%2001%20-%20Sixth.png" width="572" height="644">
+</p>
+<p align="center">
+  <img src="https://github.com/IvoPenedo29/Images/blob/master/Level%2001%20-%20Seventh.png" width="635,5" height="322">
+</p>
