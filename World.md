@@ -3,3 +3,6 @@
   The game takes place in an imaginary world called Dooland. In this setting, the scenery has a very cute appearance and vibrant colors. It is mostly defined by plants and fruits with all sorts of colors, but the ground is made up of sand, giving it a huge contrast with the rest of the elements.
 The Doolicious are the only species presented during the entire playthrough and they have a lifestyle that takes many inspirations from African Tribes since they use face paint to distinguish between themselves and their houses are also very similar.
 </p>
+<p align="center">
+  <img src="https://github.com/IvoPenedo29/Images/blob/master/World.png" width="823" height="464">
+</p>
