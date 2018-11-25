@@ -35,3 +35,41 @@
 <p align="center">
   <img src="https://github.com/IvoPenedo29/Images/blob/master/Level%2001%20-%20Seventh.png" width="573,5" height="322,5">
 </p>
+
+## Level Example 2
+<p align="justify">
+  The puzzle is divided into three parts, the first one is to reach the lever on the other side of the map, the second one is to get the fruit to put on the switch and the third and last part is to use that fruit and put it on the switch to open the door.
+</p>
+<p align="center">
+  <img src="https://github.com/IvoPenedo29/Images/blob/master/Level%2002%20-%20First.png" width="523,5" height="294,5">
+</p>
+<p align="justify">
+  To solve the first part one of the players needs to send the other to the other side using the grab and throw mechanic like so.
+</p>
+<p align="center">
+  <img src="https://github.com/IvoPenedo29/Images/blob/master/Level%2002%20-%20Second.png" width="578,5" height="325,5">
+</p>
+<p align="justify">
+  Now that one of the players is on the other side of the map he can reach and pull the lever so that the other player can join him.
+</p>
+<p align="center">
+  <img src="https://github.com/IvoPenedo29/Images/blob/master/Level%2002%20-%20Third.png" width="573,5" height="322,5">
+</p>
+<p align="justify">
+  With both players on the other side of the map, we can use the kick mechanic to make the fruit fall from the tree, making it possible to pick it up.
+</p>
+<p align="center">
+  <img src="https://github.com/IvoPenedo29/Images/blob/master/Level%2002%20-%20Fourth.png" width="543,5" height="306">
+</p>
+<p align="center">
+  <img src="https://github.com/IvoPenedo29/Images/blob/master/Level%2002%20-%20Fifth.png" width="518" height="291,5">
+</p>
+<p align="justify">
+  Having one of the players pick up the fruit and put it on the switch the puzzle is solved and both players can progress to the next level.
+</p>
+<p align="center">
+  <img src="https://github.com/IvoPenedo29/Images/blob/master/Level%2002%20-%20Sixth.png" width="549" height="309">
+</p>
+<p align="center">
+  <img src="https://github.com/IvoPenedo29/Images/blob/master/Level%2002%20-%20Seventh.png" width="585,5" height="329,5">
+</p>
