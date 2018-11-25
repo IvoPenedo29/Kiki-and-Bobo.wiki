@@ -5,3 +5,9 @@
 <p align="center">
   <img src="https://github.com/IvoPenedo29/Images/blob/master/Level%2001%20-%20First.png" width="655,5" height="368,5">
 </p>
+<p align="justify">
+  The first step to solve this puzzle is to step on the switches on the ground.
+</p>
+<p align="center">
+  <img src="https://github.com/IvoPenedo29/Images/blob/master/Level%2001%20-%20Second.png" width="666" height="374,5">
+</p>
