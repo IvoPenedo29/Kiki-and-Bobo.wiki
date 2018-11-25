@@ -5,8 +5,7 @@ Kiki and Bobo.
 Co-op 3D Platformer.
 
 ## One Sentence Resume
-Discover exciting rooms with cute visuals and a vibrant scenery where you help
-Kiki and Bobo solve exhilarating puzzles to show their real affection for each other.
+Kiki and Bobo is a co-op 3D Platformer where you discover exciting rooms with cute visuals and a vibrant scenery, and solve exhilarating puzzles to show Kiki and Bobo's real affection for each other.
 
 ## Gameplay Sinopsis
 Kiki and Bobo is a Co-op 3D Platformer where you solve puzzles by interacting
