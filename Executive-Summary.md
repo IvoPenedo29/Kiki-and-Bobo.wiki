@@ -1,9 +1,3 @@
-## Title
-Kiki and Bobo.
-
-## Genre
-Co-op 3D Platformer.
-
 ## One Sentence Resume
 Kiki and Bobo is a co-op 3D Platformer where you discover exciting rooms with cute visuals and a vibrant scenery, and solve exhilarating puzzles to show Kiki and Bobo's real affection for each other.
 
