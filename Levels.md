@@ -1,0 +1,2 @@
+Level Example 1
+This is an example of a tutorial level for the grab and throw mechanic. In here we try to make a simple and stress-free environment so that both players can learn the mechanic with no difficulty.  Both players are separated to promote individual learning of the mechanic and to solve the puzzle they both have to use it.
