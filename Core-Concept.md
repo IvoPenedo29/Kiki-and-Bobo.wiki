@@ -8,11 +8,6 @@
   The game has two main protagonists, and one secondary character. Kiki and Bobo are the main characters and the ones that the player will be “attached” through the game. The secondary character is the priest that is performing the ceremony.
 </p>
 
-## Characters
-<p align="justify">
-  The game has two main protagonists, and one secondary character. Kiki and Bobo are the main characters and the ones that the player will be “attached” through the game. The secondary character is the priest that is performing the ceremony.
-</p>
-
 ## World
 <p align="justify">
   In Kiki and Bobo we only have one world and it’s the home of the Doolicious species, but the game is going to take place in the Temple of Trials.
