@@ -4,5 +4,5 @@
 The Doolicious are the only species presented during the entire playthrough and they have a lifestyle that takes many inspirations from African Tribes since they use face paint to distinguish between themselves and their houses are also very similar.
 </p>
 <p align="center">
-  <img src="https://github.com/IvoPenedo29/Images/blob/master/World.png" width="411,5" height="232">
+  <img src="https://github.com/IvoPenedo29/Images/blob/master/World.png" width="617,25" height="348">
 </p>
