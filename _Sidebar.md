@@ -20,3 +20,6 @@ __Kiki and Bobo__
 * [Story](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Story)
   * [Story Resume](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Story#story-resume)
   * [Narrative Gameplay](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Story#narrative-gameplay)
+* [Characters](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Characters)
+  * [Main Characters](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Story#main-characters)
+  * [Antagonist](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Story#antagonist)
