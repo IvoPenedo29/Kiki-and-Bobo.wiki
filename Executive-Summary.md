@@ -12,3 +12,15 @@ Kiki and Bobo is inspired by Captain Toad Treasure Tracker in terms of perspecti
   <img src="https://github.com/IvoPenedo29/Images/blob/master/Mario%20Odyssey.png" width="316" height="178">
   <img src="https://github.com/IvoPenedo29/Images/blob/master/Captain%20Toad.jpg" width="316.5" height="178">
 </p>
+
+## Target Audience
+Kiki and Bobo is for couch co-op enthusiasts, fans of puzzle platforming in a 3D environment and lovers of cute visuals and vibrant colors.
+
+## Platform
+Windows.
+
+## Unique Selling Point
+Play couch co-op and discover solutions to puzzles and secret rewards in each room with the help of a friend or lover.
+
+## Opportunity
+For 3D Platformers in general, our average number of owners is 29 654 with an average revenue of 300 733$. While these games have a lot of different elements, games like Yooka-Laylee (3D Platformer), Snake Pass (Puzzle Platformer) and Hob (Action Adventure), the puzzle platformer genre is very looked out for, and adding co-op to it makes it twice as fun. An experience that focuses on delivering an interesting co-op experience, compelling and exciting puzzles has a lot of potential in today's market.
