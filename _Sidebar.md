@@ -12,3 +12,8 @@ __Kiki and Bobo__
   * [Unique Selling Point](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Executive-Summary#unique-selling-point)
   * [Opportunity](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Executive-Summary#opportunity)
 * [Core Concept](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Core-Concept)
+  * [Story](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Executive-Summary#story)
+  * [Characters](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Executive-Summary#characters)
+  * [World](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Executive-Summary#world)
+  * [Gameplay](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Executive-Summary#gameplay)
+  * [Game Rules](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Executive-Summary#game-rules)
