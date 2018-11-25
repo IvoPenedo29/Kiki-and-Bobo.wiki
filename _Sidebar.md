@@ -31,3 +31,6 @@ __Kiki and Bobo__
   * [Game Rules](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Gameplay#game-rules)
   * [Game Mechanics](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Gameplay#game-mechanics)
 * [Controls](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Controls)
+* [Levels](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Levels)
+  * [Level Example 1](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Levels#level-example-1)
+  * [Level Example 2](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Levels#level-example-2)
