@@ -23,3 +23,6 @@ __Kiki and Bobo__
 * [Characters](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Characters)
   * [Main Characters](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Story#main-characters)
   * [Antagonist](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Story#antagonist)
+* [World](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/World)
+  * [Dooland](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Story#dooland)
+  * [Temple of Trials](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Story#temple-of-trials)
