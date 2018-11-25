@@ -17,3 +17,6 @@ __Kiki and Bobo__
   * [World](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Executive-Summary#world)
   * [Gameplay](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Executive-Summary#gameplay)
   * [Game Rules](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Executive-Summary#game-rules)
+* [Story](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Story)
+  * [Story Resume](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Executive-Summary#story-resume)
+  * [Narrative Gameplay](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Executive-Summary#narrative-gameplay)
