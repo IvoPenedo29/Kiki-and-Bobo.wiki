@@ -5,3 +5,8 @@
 <p align="center">
   <img src="https://github.com/IvoPenedo29/Images/blob/master/Kiki%20and%20Bobo%20-%20Characters.png" width="648" height="280,5">
 </p>
+
+## Antagonist
+<p align="justify">
+  The owner of the Temple of Trials is a Priest that helps Kiki and Bobo from time to time with certain hints about the level their at. The Priest is a corrupted Doolie who wants to be better and to be seen as a higher being.
+</p>
