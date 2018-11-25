@@ -17,3 +17,12 @@
 <p align="center">
   <img src="https://github.com/IvoPenedo29/Images/blob/master/Level%2001%20-%20Third.png" width="596,5" height="335,5">
 </p>
+<p align="justify">
+  When this situation is presented both players need to use the mechanic to surpass this hurdle. 
+</p>
+<p align="center">
+  <img src="https://github.com/IvoPenedo29/Images/blob/master/Level%2001%20-%20Fourth.png" width="595" height="334,5">
+</p>
+<p align="center">
+  <img src="https://github.com/IvoPenedo29/Images/blob/master/Level%2001%20-%20Fifth.png" width="635,5" height="357">
+</p>
