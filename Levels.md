@@ -11,3 +11,9 @@
 <p align="center">
   <img src="https://github.com/IvoPenedo29/Images/blob/master/Level%2001%20-%20Second.png" width="666" height="374,5">
 </p>
+<p align="justify">
+  When you do that two spheres fall down from the ceiling. But there is a problem, the blue sphere is on the red player's side and the red sphere is on the blue player's side. 
+</p>
+<p align="center">
+  <img src="https://github.com/IvoPenedo29/Images/blob/master/Level%2001%20-%20Third.png" width="596,5" height="335,5">
+</p>
