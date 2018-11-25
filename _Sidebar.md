@@ -30,3 +30,4 @@ __Kiki and Bobo__
   * [Overview](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Gameplay#overview)
   * [Game Rules](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Gameplay#game-rules)
   * [Game Mechanics](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Gameplay#game-mechanics)
+* [Controls](https://github.com/IvoPenedo29/Kiki-and-Bobo/wiki/Controls)
